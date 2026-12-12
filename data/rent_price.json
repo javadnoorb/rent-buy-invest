@@ -1,11 +1,11 @@
 {
- "source_title": "National rent-to-price ratio of owner-occupied homes: BEA imputed rent of owner-occupied housing ÷ Federal Reserve Z.1 market value of owner-occupied real estate (via FRED)",
+ "source_title": "National rent-to-price ratio of owner-occupied homes: BEA imputed rent of owner-occupied housing \u00f7 Federal Reserve Z.1 market value of owner-occupied real estate (via FRED)",
  "source_url": "https://fred.stlouisfed.org/series/DOWNRC1A027NBEA",
  "sources": {
   "rent": "https://fred.stlouisfed.org/series/DOWNRC1A027NBEA",
   "value": "https://fred.stlouisfed.org/series/HOOREVLMHMV"
  },
- "fetched_utc": "2026-10-24T11:59:05Z",
+ "fetched_utc": "2026-12-12T07:08:12Z",
  "ratio": {
   "1952": 0.05599,
   "1953": 0.05782,
@@ -38,18 +38,18 @@
   "1980": 0.06295,
   "1981": 0.06351,
   "1982": 0.06406,
-  "1983": 0.06607,
-  "1984": 0.06409,
-  "1985": 0.06105,
-  "1986": 0.05909,
-  "1987": 0.05764,
-  "1988": 0.05714,
+  "1983": 0.06608,
+  "1984": 0.06413,
+  "1985": 0.06108,
+  "1986": 0.0591,
+  "1987": 0.05765,
+  "1988": 0.05713,
   "1989": 0.05665,
-  "1990": 0.05822,
+  "1990": 0.05823,
   "1991": 0.06034,
   "1992": 0.06154,
-  "1993": 0.06232,
-  "1994": 0.06361,
+  "1993": 0.06231,
+  "1994": 0.0636,
   "1995": 0.06615,
   "1996": 0.06778,
   "1997": 0.0688,
@@ -78,8 +78,8 @@
   "2020": 0.05759,
   "2021": 0.05043,
   "2022": 0.04752,
-  "2023": 0.0503,
-  "2024": 0.05083,
-  "2025": 0.0525
+  "2023": 0.05029,
+  "2024": 0.05081,
+  "2025": 0.05247
  }
 }

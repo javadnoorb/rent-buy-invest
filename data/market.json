@@ -1,9 +1,9 @@
 {
- "fetched_utc": "2026-11-27T22:46:13Z",
+ "fetched_utc": "2026-12-12T07:07:19Z",
  "treasury": {
-  "date": "2026-11-27",
-  "y10": 4.94,
-  "bill3m": 4.35,
+  "date": "2026-12-11",
+  "y10": 4.88,
+  "bill3m": 4.37,
   "source_title": "U.S. Treasury daily par yield curve rates",
   "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
  },
@@ -117,9 +117,9 @@
   ]
  },
  "cpi": {
-  "month": "2026-09",
+  "month": "2026-11",
   "yoy": 3.7,
-  "core_yoy": 2.6,
+  "core_yoy": 2.9,
   "source_title": "BLS Consumer Price Index (CPI-U and core, not seasonally adjusted)",
   "source_url": "https://www.bls.gov/cpi/"
  }
