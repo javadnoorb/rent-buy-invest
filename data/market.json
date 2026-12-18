@@ -1,112 +1,112 @@
 {
- "fetched_utc": "2026-12-12T07:07:19Z",
+ "fetched_utc": "2026-12-18T19:01:09Z",
  "treasury": {
-  "date": "2026-12-11",
-  "y10": 4.88,
-  "bill3m": 4.37,
+  "date": "2026-12-17",
+  "y10": 4.99,
+  "bill3m": 4.4,
   "source_title": "U.S. Treasury daily par yield curve rates",
   "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
  },
  "zillow": {
-  "month": "2026-10",
+  "month": "2026-11",
   "us": {
-   "zhvi": 364288,
-   "zori": 1913,
-   "zhvi_yoy": 1.1,
-   "zori_yoy": 2.9
+   "zhvi": 360918,
+   "zori": 1893,
+   "zhvi_yoy": 0.8,
+   "zori_yoy": 3.1
   },
   "metros": {
    "atlanta": {
-    "zhvi": 372927,
-    "zori": 1828
+    "zhvi": 369231,
+    "zori": 1816
    },
    "austin": {
-    "zhvi": 409032,
-    "zori": 1584
+    "zhvi": 405097,
+    "zori": 1567
    },
    "boston": {
-    "zhvi": 724414,
-    "zori": 2945
+    "zhvi": 715900,
+    "zori": 3003
    },
    "charlotte": {
-    "zhvi": 378467,
-    "zori": 1713
+    "zhvi": 374760,
+    "zori": 1697
    },
    "chicago": {
-    "zhvi": 355724,
-    "zori": 2123
+    "zhvi": 352617,
+    "zori": 2097
    },
    "cleveland": {
-    "zhvi": 249000,
-    "zori": 1417
+    "zhvi": 245776,
+    "zori": 1405
    },
    "dallas": {
-    "zhvi": 355153,
-    "zori": 1647
+    "zhvi": 352151,
+    "zori": 1628
    },
    "denver": {
-    "zhvi": 551484,
-    "zori": 1884
+    "zhvi": 544524,
+    "zori": 1865
    },
    "detroit": {
-    "zhvi": 261543,
-    "zori": 1497
+    "zhvi": 257871,
+    "zori": 1482
    },
    "las-vegas": {
-    "zhvi": 419365,
-    "zori": 1723
+    "zhvi": 414829,
+    "zori": 1709
    },
    "los-angeles": {
-    "zhvi": 948751,
-    "zori": 2913
+    "zhvi": 943434,
+    "zori": 2902
    },
    "miami": {
-    "zhvi": 478673,
-    "zori": 2652
+    "zhvi": 474968,
+    "zori": 2632
    },
    "minneapolis": {
-    "zhvi": 383170,
-    "zori": 1733
+    "zhvi": 378961,
+    "zori": 1718
    },
    "new-york": {
-    "zhvi": 730098,
-    "zori": 3450
+    "zhvi": 725529,
+    "zori": 3350
    },
    "philadelphia": {
-    "zhvi": 384753,
-    "zori": 1884
+    "zhvi": 381057,
+    "zori": 1864
    },
    "phoenix": {
-    "zhvi": 438867,
-    "zori": 1717
+    "zhvi": 434711,
+    "zori": 1710
    },
    "portland": {
-    "zhvi": 534997,
-    "zori": 1799
+    "zhvi": 528887,
+    "zori": 1789
    },
    "raleigh": {
-    "zhvi": 425747,
-    "zori": 1658
+    "zhvi": 421555,
+    "zori": 1635
    },
    "san-diego": {
-    "zhvi": 926859,
-    "zori": 2936
+    "zhvi": 917844,
+    "zori": 2926
    },
    "san-francisco": {
-    "zhvi": 1125840,
-    "zori": 3438
+    "zhvi": 1118402,
+    "zori": 3437
    },
    "seattle": {
-    "zhvi": 712034,
-    "zori": 2225
+    "zhvi": 702623,
+    "zori": 2208
    },
    "tampa": {
-    "zhvi": 356170,
-    "zori": 1975
+    "zhvi": 353746,
+    "zori": 1955
    },
    "washington-dc": {
-    "zhvi": 568080,
-    "zori": 2379
+    "zhvi": 561998,
+    "zori": 2361
    }
   },
   "source_title": "Zillow Home Value Index (ZHVI, mid tier, smoothed, seasonally adjusted) and Zillow Observed Rent Index (ZORI, smoothed). Data: Zillow Group",
